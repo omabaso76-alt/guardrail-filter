@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guardrail settings</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:480px;margin:0 auto;padding:20px;line-height:1.5}
+ button{padding:12px 16px;border-radius:10px;border:0;background:#2563eb;color:#fff;font-size:16px;margin:6px 0}
+ button:disabled{background:#9ca3af}.box{border:1px solid #d1d5db;border-radius:12px;padding:14px;margin:14px 0}
+</style></head>
+<body>
+<h1>Guardrail</h1>
+<div class="box"><strong>Status:</strong> <span id="status">…</span></div>
+<div class="box">
+ <p>To pause the filter you must request it, wait <strong>72 hours</strong>, then you get a <strong>1 hour</strong> window. Requesting is the only way. Nothing here can turn it off instantly.</p>
+ <button id="request">Request a pause</button>
+ <button id="pause" disabled>Pause for 1 hour</button>
+ <p id="info"></p>
+</div>
+<script src="options.js"></script>
+</body></html>
